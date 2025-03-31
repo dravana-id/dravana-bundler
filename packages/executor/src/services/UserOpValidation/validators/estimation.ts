@@ -39,6 +39,11 @@ export class EstimationService {
     private networkConfig: NetworkConfig,
     private logger: Logger
   ) {
+
+logger.debug("vvvvvvvvvvvvvvv");
+logger.debug(this.provider);
+logger.debug("vvvvvvvvvvvvvvv");
+logger.debug(networkConfig);
     this.gethTracer = new GethTracer(
       this.provider as providers.JsonRpcProvider,
       this.networkConfig
@@ -53,6 +58,7 @@ export class EstimationService {
       entryPoint,
       this.provider
     );
+this.logger.debug("AAvvvvvvvvvvvvvvv");
 
     const gasLimit = this.networkConfig.gasFeeInSimulation
       ? getUserOpGasLimit(
@@ -61,22 +67,26 @@ export class EstimationService {
           this.networkConfig.estimationGasLimit
         )
       : undefined;
+this.logger.debug("BBvvvvvvvvvvvvvvv");
 
     const errorResult = await entryPointContract.callStatic
       .simulateHandleOp(userOp, AddressZero, BytesZero, {
         gasLimit,
       })
       .catch((e: any) => nonGethErrorHandler(entryPointContract, e));
+this.logger.debug(errorResult.errorName);
 
     if (errorResult.errorName === "FailedOp") {
-      throw new RpcError(
-        errorResult.errorArgs.at(-1),
-        RpcErrorCodes.VALIDATION_FAILED
-      );
+this.logger.debug("failedop");
+      //throw new RpcError(
+        //errorResult.errorArgs.at(-1),
+        //RpcErrorCodes.VALIDATION_FAILED
+      //);
     }
+this.logger.debug("DDvvvvvvvvvvvvvvv");
 
     if (errorResult.errorName !== "ExecutionResult") {
-      throw errorResult;
+      //throw errorResult;
     }
 
     return errorResult.errorArgs;

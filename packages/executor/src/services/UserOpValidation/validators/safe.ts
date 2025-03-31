@@ -406,12 +406,13 @@ export class SafeValidationService {
               );
             }
           }
-
+this.logger.debug('33333333333 entStakes:')
+this.logger.debug(entStakes)
           if (requireStakeSlot != null) {
             const stake = await this.reputationService.checkStake(entStakes);
             if (stake.code != 0) {
               throw new RpcError(
-                `unstaked ${entityTitle} accessed ${nameAddr(
+                `KODE ERROR ${stake.msg} entStakes nya ${entStakes} unstaked ${entityTitle} accessed ${nameAddr(
                   addr,
                   entityTitle
                 )} slot ${requireStakeSlot}`,

@@ -1,0 +1,13 @@
+{
+  "entryPoints": [
+    "0x1B595edb231Ea8d6c6e4a4Fdb0C535C1b0533a53"
+  ],
+  "relayers": ["0xf93c59a8092c4225462c9dd68ee822e309bbb06e4b4aab851497fa1ac5901054"],
+  "beneficiary": "0x76ad6ab8e9d4b10B27D949a414E9AA18c665EF9f",
+  "rpcEndpoint": "https://mainnet.base.org",
+  "whitelistedEntities": {
+    "factory": ["0xF8b1C002Fe8b6a8e71B6f39C7c2Ed417a5023AeE"],
+    "paymaster": ["0x3504EF7e4d4a8BE2918Edaa6b7602FDD911897DC"],
+    "account": []
+  }
+}

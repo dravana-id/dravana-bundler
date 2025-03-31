@@ -1,0 +1,13 @@
+{
+  "entryPoints": [
+    "0xbc4f1464710480799e482f63E7fD1ddC1Aa2D338"
+  ],
+  "relayers": ["0xa0cf02afe914733a74bc6cb247ca465d685c52f8aeeb814f7ff9f540630c7f4f"],
+  "beneficiary": "0x863a91B25e6D494AC06A90c09Ac58E55210C10f6",
+  "rpcEndpoint": "https://rpc.soniclabs.com",
+  "whitelistedEntities": {
+    "factory": ["0x72EBad5Ef91f87A1E8424fef63dD1881AaAf40bc"],
+    "paymaster": ["0xb5aa0109C903257713b498A71cCb3B53989c770a"],
+    "account": []
+  }
+}

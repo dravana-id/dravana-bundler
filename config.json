@@ -1,0 +1,13 @@
+{
+  "entryPoints": [
+    "0x871c04987b99e344F06c8E2a53Dd99F3E9BBbb08"
+  ],
+  "relayers": ["0xf93c59a8092c4225462c9dd68ee822e309bbb06e4b4aab851497fa1ac5901054"],
+  "beneficiary": "0x863a91B25e6D494AC06A90c09Ac58E55210C10f6",
+  "rpcEndpoint": "https://dravana.network/rpc",
+  "whitelistedEntities": {
+    "factory": ["0xa52840dc086a93f9aEFb9Fa583Ea9c08AB409616"],
+    "paymaster": ["0x96Ee94ec6CD020BAB974a77c2ab88549959669C4"],
+    "account": []
+  }
+}

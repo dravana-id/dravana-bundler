@@ -175,22 +175,31 @@ export class Eth {
     };
 
     if (this.chainId == 80002) {
-      userOp.callGasLimit = BigNumber.from(20e6);
-      userOp.preVerificationGas = BigNumber.from(50000);
-      userOp.verificationGasLimit = BigNumber.from(3e6);
+      userOp.callGasLimit = BigNumber.from(100e6);//20e6);
+      userOp.preVerificationGas = BigNumber.from(250000);//50000);
+      userOp.verificationGasLimit = BigNumber.from(15e6);//3e6);
     }
 
     if (userOp.signature.length <= 2) {
       userOp.signature = ECDSA_DUMMY_SIGNATURE;
     }
+this.logger.debug("zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz");
 
     const returnInfo = await this.userOpValidationService.validateForEstimation(
       userOp,
       entryPoint
     );
+this.logger.debug("11111111111");
+this.logger.debug(returnInfo);
 
     // eslint-disable-next-line prefer-const
     let { preOpGas, validAfter, validUntil, paid } = returnInfo;
+this.logger.debug("2222222222222");
+this.logger.debug(preOpGas);
+this.logger.debug(userOp.preVerificationGas);
+this.logger.debug(this.config.vglMarkupPercent);
+this.logger.debug(this.config.vglMarkup);
+
 
     const verificationGasLimit = BigNumber.from(preOpGas)
       .sub(userOp.preVerificationGas)
@@ -198,6 +207,8 @@ export class Eth {
       .div(10000) // % markup
       .add(this.config.vglMarkup)
       .toNumber();
+
+this.logger.debug("33333333333333");
 
     // calculate callGasLimit based on paid fee
     const { cglMarkup } = this.config;
@@ -213,6 +224,7 @@ export class Eth {
     }
 
     //< checking for execution revert
+
     await this.provider
       .estimateGas({
         from: entryPoint,

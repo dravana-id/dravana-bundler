@@ -1,5 +1,5 @@
 <div align="center">
-  <h1 align="center">Skandha</h1>
+  <h1 align="center">Dravana Bundler</h1>
 </div>
 
 <!-- PROJECT LOGO -->
@@ -8,10 +8,12 @@
   <img src="https://public.etherspot.io/assets/etherspot.gif" width="200" height="200">
   <p>
     <b>
-      A modular, developer-friendly Typescript Bundler for Ethereum EIP-4337 Account Abstraction
+      A modular, developer-friendly Typescript bundler for Dravana EIP-4337 Account Abstraction
     </b>
    </p>
 </div>
+
+> Dravana Bundler is a Dravana-branded distribution of the Skandha bundler stack.
 
 <div align="center">
   <p>

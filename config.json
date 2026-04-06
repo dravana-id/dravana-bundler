@@ -1,13 +1,13 @@
 {
   "entryPoints": [
-    "0x871c04987b99e344F06c8E2a53Dd99F3E9BBbb08"
+    "0x067ACab1316Ce9Cea3e7783488506459FE9DE9ed"
   ],
-  "relayers": ["0xf93c59a8092c4225462c9dd68ee822e309bbb06e4b4aab851497fa1ac5901054"],
-  "beneficiary": "0x863a91B25e6D494AC06A90c09Ac58E55210C10f6",
-  "rpcEndpoint": "https://dravana.network/rpc",
+  "relayers": ["0x978b20636e889108de0cc7fba38dacfdadf89723866d417c916eb289cb795c6c"],
+  "beneficiary": "0x26AF57A791952dc1f59E3964cfd936212E5f6C36",
+  "rpcEndpoint": "https://testnet.langitchain.xyz/rpc",
   "whitelistedEntities": {
-    "factory": ["0xa52840dc086a93f9aEFb9Fa583Ea9c08AB409616"],
-    "paymaster": ["0x96Ee94ec6CD020BAB974a77c2ab88549959669C4"],
+    "factory": ["0x5e3B35de34a6967357172284B2a0573dECFBe80E"],
+    "paymaster": ["0x8BCb00318a5E6D6104c05Eeb37056440E7E475FA"],
     "account": []
   }
 }

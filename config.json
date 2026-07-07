@@ -1,13 +1,15 @@
 {
   "entryPoints": [
-    "0xF1CbdDe61b6A1BF96e57fE9AC9E78EbFb134Cd86"
+    "0x88bcd5eA3a615E17c4c6fEE4Ef33d396352cC5Ca"
   ],
-  "relayers": ["0x111a1b5e3e4bad6bf091024947f8efc87e23b4350e535daa673026ad1b83e105"],
-  "beneficiary": "0xa6df7fc4e46cc61Ec148Cf5a7266D8c354d2cbaB",
+  "relayers": ["0xa4ea25f899d67a9b836c4ce4e08fd778c9c5810588576313de2492846f02b4e1"],
+  "beneficiary": "0xBdA1E775dC6946d753600b3E150422D4d46f2FA9",
   "rpcEndpoint": "https://chain.dravana.id/rpc",
+  "userOpGasLimit": 45000000,
+  "skipBundleValidation": true,
   "whitelistedEntities": {
-    "factory": ["0xBfE38E830a09740f930494769012699a4D2208d6"],
-    "paymaster": ["0x83f27d1f907dfbe2C53c4073d0bF83E826e26181"],
-    "account": []
+    "factory": ["0xa15fF893be9fF029dA3DCE6DF7fdDab9205b62Ca"],
+    "paymaster": ["0x2681eb171EDEc8FB357A68cdDf1b57F921964DfD"],
+    "account": ["0x8C6eEB0809a13691F71ea29322C62E776A3CE8fe"]
   }
 }
